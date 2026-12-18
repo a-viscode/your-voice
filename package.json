@@ -1,0 +1,23 @@
+{
+  "name": "your-voice",
+  "version": "0.1.0",
+  "private": false,
+  "type": "module",
+  "license": "MIT",
+  "description": "Agent skill that learns how you write, in registers, and stops asking once the profile is confirmed. Local editable profile, onboarding state machine, zero-dependency CLI, templates, rubric, and tests.",
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "test": "node --test",
+    "status": "node skills/your-voice/scripts/voice.mjs status",
+    "questions": "node skills/your-voice/scripts/voice.mjs questions",
+    "validate": "node skills/your-voice/scripts/voice.mjs validate"
+  },
+  "keywords": [
+    "agent-skill",
+    "voice-profile",
+    "writing",
+    "onboarding"
+  ]
+}

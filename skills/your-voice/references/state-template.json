@@ -1,0 +1,15 @@
+{
+  "schemaVersion": 1,
+  "onboarded": false,
+  "confirmedByUser": false,
+  "profileVersion": 0,
+  "onboardedAt": "",
+  "registers": [],
+  "sampleCounts": {},
+  "validation": {},
+  "progress": {
+    "phase": "not-started",
+    "completed": []
+  },
+  "notes": ""
+}
